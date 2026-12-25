@@ -1,0 +1,61 @@
+軟軟-POE2特效調整工具 使用或參考下列專案：
+
+・oozextract 0.5.8 (MIT) - 解壓縮  https://github.com/lvlvllvlvllvlvl/oozextract
+  oozdec.dll 是用它編譯的解壓元件，內含的其他 Rust 套件採 MIT、Apache-2.0 或相容授權。
+・PoeRedux (MIT, Copyright (c) 2026 Gineticus) - 修改欄位與寫入方式參考  https://github.com/Gineticus/PoeRedux
+・LibGGPK3 - GGPK 檔案格式的參考資料，本工具沒有使用它的程式碼  https://github.com/aianlinb/LibGGPK3
+・Python (PSF License)、Tcl/Tk (BSD 類)、PyInstaller (GPL 加例外條款，允許散布打包成品)
+
+解壓元件內含的 Rust 套件（都可依 MIT 授權使用）：
+  anstream 1.0.1 (MIT OR Apache-2.0) Copyright (c) Individual contributors
+  anstyle 1.0.15 (MIT OR Apache-2.0) Copyright (c) Individual contributors
+  anstyle-parse 1.0.1 (MIT OR Apache-2.0) Copyright (c) Individual contributors
+  anstyle-query 1.1.6 (MIT OR Apache-2.0) Copyright (c) Individual contributors
+  anstyle-wincon 3.0.12 (MIT OR Apache-2.0) Copyright (c) Individual contributors
+  bytemuck 1.25.2 (Zlib OR Apache-2.0 OR MIT) Copyright (c) 2019 Daniel "Lokathor" Gee.
+  bytes 1.12.2 (MIT) Copyright (c) 2018 Carl Lerche
+  colorchoice 1.0.6 (MIT OR Apache-2.0) Copyright (c) Individual contributors
+  env_filter 2.1.0 (MIT OR Apache-2.0) Copyright (c) Individual contributors
+  env_logger 0.11.13 (MIT OR Apache-2.0) Copyright (c) Individual contributors
+  futures 0.3.34 (MIT OR Apache-2.0) Copyright (c) 2016 Alex Crichton; Copyright (c) 2017 The Tokio Authors
+  futures-channel 0.3.34 (MIT OR Apache-2.0) Copyright (c) 2016 Alex Crichton; Copyright (c) 2017 The Tokio Authors
+  futures-core 0.3.34 (MIT OR Apache-2.0) Copyright (c) 2016 Alex Crichton; Copyright (c) 2017 The Tokio Authors
+  futures-executor 0.3.34 (MIT OR Apache-2.0) Copyright (c) 2016 Alex Crichton; Copyright (c) 2017 The Tokio Authors
+  futures-io 0.3.34 (MIT OR Apache-2.0) Copyright (c) 2016 Alex Crichton; Copyright (c) 2017 The Tokio Authors
+  futures-macro 0.3.34 (MIT OR Apache-2.0) Copyright (c) 2016 Alex Crichton; Copyright (c) 2017 The Tokio Authors
+  futures-sink 0.3.34 (MIT OR Apache-2.0) Copyright (c) 2016 Alex Crichton; Copyright (c) 2017 The Tokio Authors
+  futures-task 0.3.34 (MIT OR Apache-2.0) Copyright (c) 2016 Alex Crichton; Copyright (c) 2017 The Tokio Authors
+  futures-util 0.3.34 (MIT OR Apache-2.0) Copyright (c) 2016 Alex Crichton; Copyright (c) 2017 The Tokio Authors
+  is_terminal_polyfill 1.70.2 (MIT OR Apache-2.0) Copyright (c) Individual contributors
+  log 0.4.35 (MIT OR Apache-2.0) Copyright (c) 2014 The Rust Project Developers
+  memchr 2.8.4 (Unlicense OR MIT) Copyright (c) 2015 Andrew Gallant
+  once_cell_polyfill 1.70.2 (MIT OR Apache-2.0) Copyright (c) Individual contributors
+  oozextract 0.5.8 (MIT)
+  pin-project-lite 0.2.19 (Apache-2.0 OR MIT)
+  proc-macro2 1.0.107 (MIT OR Apache-2.0)
+  proc-macro2 1.0.107 (MIT OR Apache-2.0)
+  quote 1.0.47 (MIT OR Apache-2.0)
+  quote 1.0.47 (MIT OR Apache-2.0)
+  safe_arch 0.7.4 (Zlib OR Apache-2.0 OR MIT) Copyright (c) 2020 Daniel "Lokathor" Gee.; Copyright (c) 2023 Daniel "Lokathor" Gee.
+  slab 0.4.12 (MIT) Copyright (c) 2019 Carl Lerche
+  syn 2.0.119 (MIT OR Apache-2.0)
+  syn 2.0.119 (MIT OR Apache-2.0)
+  syn 3.0.10 (MIT OR Apache-2.0)
+  test-log 0.2.21 (Apache-2.0 OR MIT) Copyright (c) 2020 Daniel Müller
+  test-log-core 0.2.21 (Apache-2.0 OR MIT) Copyright (c) 2020 Daniel Müller
+  test-log-macros 0.2.21 (Apache-2.0 OR MIT) Copyright (c) 2020 Daniel Müller
+  unicode-ident 1.0.27 ((MIT OR Apache-2.0) AND Unicode-3.0) Copyright © 1991-2023 Unicode, Inc.
+  utf8parse 0.2.2 (Apache-2.0 OR MIT) Copyright (c) 2016 Joe Wilm
+  wide 0.7.33 (Zlib OR Apache-2.0 OR MIT) Copyright (c) 2020 Daniel "Lokathor" Gee.
+  windows-link 0.101.0 (MIT OR Apache-2.0) Copyright (c) Microsoft Corporation.
+  windows-sys 0.101.0 (MIT OR Apache-2.0) Copyright (c) Microsoft Corporation.
+
+Python 與 Tcl/Tk 的授權全文在下載檔的「授權」資料夾。
+
+MIT License（適用於上面標示 MIT 的專案，著作權屬各專案作者）
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
